@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Checkbox as CheckboxPrimitive } from "bits-ui";
-	import CheckIcon from 'phosphor-svelte/lib/Check';
 	import MinusIcon from 'phosphor-svelte/lib/Minus';
+	import CheckIcon from 'phosphor-svelte/lib/Check';
 	import { cn, type WithoutChildrenOrChild } from "#lib/utils.js";
 
 	let {
@@ -29,10 +29,10 @@
 			data-slot="checkbox-indicator"
 			class="[&>svg]:size-3.5 grid place-content-center text-current transition-none"
 		>
-			{#if checked}
-				<CheckIcon  />
-			{:else if indeterminate}
+			{#if indeterminate}
 				<MinusIcon  />
+			{:else if checked}
+				<CheckIcon  />
 			{/if}
 		</div>
 	{/snippet}
