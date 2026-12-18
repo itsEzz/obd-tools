@@ -12,6 +12,11 @@ const json = readFileSync(file, 'utf8');
 const pkg = JSON.parse(json);
 
 export default defineConfig({
+	test: {
+		environment: 'node',
+		include: ['**/*.test.ts'],
+		setupFiles: ['./tests/setup.ts']
+	},
 	staged: {
 		'*': 'vp check --fix'
 	},

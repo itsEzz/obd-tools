@@ -22,6 +22,8 @@ pnpm install          # install dependencies
 pnpm dev              # start dev server (http://localhost:5173)
 pnpm build            # production build
 pnpm preview          # preview production build
+pnpm test             # run the Vitest suite once
+pnpm test:watch       # rerun tests when files change
 ```
 
 Copy `.env.example` to `.env` and adjust any values (optional — the app runs without it).
