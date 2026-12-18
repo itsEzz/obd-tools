@@ -84,8 +84,10 @@
 						variant="link"
 						rel="external noopener noreferrer"
 						href="https://tenor.com/view/ollie-owl-animation-tv-kids-gif-17328099"
-						target="_blank">{m.home_welcome_gif_source_link_label()}</Button
+						target="_blank"
 					>
+						{m.home_welcome_gif_source_link_label()}
+					</Button>
 				</div>
 				<div class="text-center lg:text-start">
 					<h1 class="text-2xl font-bold sm:text-3xl md:text-4xl">
