@@ -28,3 +28,4 @@ project.inlang/cache/
 
 # Logs
 *.log
+.vitest/
